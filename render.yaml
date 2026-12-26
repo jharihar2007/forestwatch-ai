@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: forestwatch-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-deploy.txt
+    startCommand: python server.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: DEMO_MODE
+        value: "false"
+      - key: SATELLITE_SEARCH_WINDOW_DAYS
+        value: "30"

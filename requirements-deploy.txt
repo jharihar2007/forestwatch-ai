@@ -1,0 +1,14 @@
+# Lightweight production dependencies for ForestWatch AI web server (server.py)
+# Uses pure-HTTP Planetary Computer Sentinel-2 L2A API (no GDAL/rasterio required)
+
+starlette>=0.46,<2.0
+uvicorn>=0.30,<1.0
+numpy>=1.26,<3.0
+opencv-python-headless>=4.9,<5.0
+Pillow>=10.3,<12.0
+matplotlib>=3.8,<4.0
+requests>=2.31,<3.0
+python-dotenv>=1.0,<2.0
+geopy>=2.4,<3.0
+langgraph>=0.2.0,<1.0
+langchain-core>=0.3.0,<1.0

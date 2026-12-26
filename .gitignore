@@ -1,0 +1,32 @@
+# Environment
+.env
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data / outputs (keep folder structure via .gitkeep, ignore contents)
+data/cache/*
+!data/cache/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+outputs/change_maps/*
+!outputs/change_maps/.gitkeep
+outputs/reports/*
+!outputs/reports/.gitkeep
+
+# Sample rasters are optional/user-provided; ignore by default
+data/sample/*.tif
+data/sample/*.tiff
+!data/sample/README.md
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.log

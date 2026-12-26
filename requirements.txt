@@ -1,0 +1,45 @@
+# ForestWatch AI -- Python dependencies
+# Tested with Python 3.11+
+
+# --- Frontend / app framework ---
+streamlit>=1.36,<2.0
+
+# --- Core scientific / numerical ---
+numpy>=1.26,<3.0
+pandas>=2.2,<3.0
+pyarrow>=14.0,<20.0
+
+# --- Image processing ---
+opencv-python-headless>=4.9,<5.0
+Pillow>=10.3,<11.0
+
+# --- Visualization ---
+matplotlib>=3.8,<4.0
+plotly>=5.22,<6.0
+folium>=0.16,<1.0
+streamlit-folium>=0.22,<1.0
+
+# --- Geocoding ---
+geopy>=2.4,<3.0
+
+# --- Geospatial processing ---
+rasterio>=1.3,<2.0
+geopandas>=0.14,<1.0
+shapely>=2.0,<3.0
+pyproj>=3.6,<4.0
+
+# --- HTTP / API access (Copernicus Data Space Ecosystem) ---
+requests>=2.31,<3.0
+
+# --- Environment variable management ---
+python-dotenv>=1.0,<2.0
+
+# --- AI report generation ---
+google-generativeai>=0.7,<1.0
+
+# --- AI Agent Orchestration ---
+langgraph>=0.2.0,<1.0
+langchain-core>=0.3.0,<1.0
+
+# --- Testing ---
+pytest>=8.0,<9.0
